@@ -400,6 +400,20 @@
     .totop { width: 42px; height: 42px; }
     .mhint { display: block; width: 100%; }
   }
+  /* stacked, labelled filters and occasion cards */
+  .controls .group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .controls .group[data-l]::before { content: attr(data-l); flex: 0 0 100%; font: 700 11px 'Inter', sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--text-dim); margin: 4px 0 0; }
+  .occs { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
+  .occ { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center; padding: 10px 12px; border-radius: 12px; line-height: 1.2; }
+  .occ .em { grid-row: 1 / span 2; font-size: 22px; }
+  .occ small { grid-column: 2; }
+  @media (max-width: 640px) {
+    .controls .group { flex-wrap: wrap; overflow: visible; margin: 0; padding: 0; -webkit-mask-image: none; mask-image: none; }
+    .controls .chip { flex: 0 0 auto; min-height: 34px; padding: 6px 11px; font-size: 12px; letter-spacing: .06em; }
+    .occs { grid-template-columns: 1fr 1fr; flex-wrap: wrap; overflow: visible; margin: 0; padding: 0; }
+    .occ { font-size: 14px; padding: 9px 10px; }
+    .occ .em { font-size: 20px; }
+  }
 
   .ent { max-width: 980px; margin: 0 auto; padding: 110px 5vw 60px; }
   .crumbs { font-size: 14px; color: var(--text-dim); letter-spacing: .04em; } .crumbs a { color: var(--text-body); text-decoration: none; } .crumbs a:hover { color: var(--teal); }
