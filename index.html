@@ -419,6 +419,12 @@
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap" rel="stylesheet">
+<style id="hero-img">
+.hero .art{background:url(img/hero-stadium.jpg) center bottom/cover no-repeat,#FAFAF7;filter:none;animation:drift 30s ease-in-out infinite alternate}
+.hero .veil{background:linear-gradient(180deg,rgba(250,250,247,.93) 0%,rgba(250,250,247,.86) 45%,rgba(250,250,247,.55) 72%,rgba(250,250,247,.18) 100%)}
+.hero .pill,.hero .sportlinks a{background:rgba(255,255,255,.9)}
+@media(max-width:700px){.hero .art{background-image:url(img/hero-stadium-m.jpg)}.hero .veil{background:linear-gradient(180deg,rgba(250,250,247,.94) 0%,rgba(250,250,247,.82) 55%,rgba(250,250,247,.4) 100%)}}
+</style>
 </head>
 <body>
 
@@ -429,7 +435,7 @@
 </header>
 
 <section class="hero" id="top">
-  <div class="art" role="img" aria-label="Abstract line drawing of sports venues"></div>
+  <div class="art" role="img" aria-label="Illustration of a floodlit stadium at dusk, seen from a hospitality box"></div>
   <div class="veil"></div>
   <div class="kicker">Football · Rugby · Cricket · Racing · Major events</div>
   <h1 class="word">Find your seats.<br><span class="n">Beat the touts.</span></h1>
